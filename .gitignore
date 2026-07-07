@@ -1,0 +1,5 @@
+# Generated CSV exports
+*.csv
+
+# VS Code local settings (optional)
+.vscode/
